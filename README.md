@@ -44,7 +44,6 @@ The site will be available at `http://localhost:3000`
 
 1. **Prayer Site** - Weekly prayer alerts for global emergencies
 2. **Maisha** - Knowledge commons for health and community resilience
-3. **NaloxoneForAll** - Community-led overdose response
 
 ## Incubator Projects
 
