@@ -62,7 +62,6 @@ export const LIVE_PROJECTS: LiveProject[] = [
 
 export const IN_DEVELOPMENT = [
   { name: 'Toivo', summary: 'Transparent donations, receipts and disbursements for mercy work.', href: '/pending#toivo' },
-  { name: 'NaloxoneForAll', summary: 'Community-led overdose response: awareness, kits and honest reporting.', href: '/pending#naloxoneforall' },
   { name: 'Heartbeat', summary: 'Alive-and-safe check-ins for people in crisis zones, with records that cannot be altered.', href: '/pending#heartbeat' },
   { name: 'Prayer', summary: 'Weekly prayer alerts for emergencies around the world, edited by a person.', href: '/pending#prayer' },
   { name: 'PurrBuild', summary: 'A free game about rebuilding trust, infrastructure and health in fragile places.', href: '/pending#purrbuild' },
